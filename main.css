@@ -1,3 +1,6 @@
+
+
+
 .containerss{
     display: flex;
     flex-direction: column;
@@ -8,28 +11,55 @@
     border-bottom-left-radius: 10px;
 }
 
-.navbar_container{
-
+.navbar-brand{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-top: 15px;
 }
 
-.navbar{
-    height: 100vh;
-    align-items: start;
+.nav-img{
+    margin-left: 15px;
 }
+
+.navbar-collapse{
+    align-items: flex-start !important;
+    margin-top: 10px;
+    width: 100%;
+}
+
 
 .navbar-nav{
     flex-direction: column !important;
+    width: 100%;
 }
 
 .nav-link{
     color: white;
+    border-radius: 5px;
 }
 
 .nav-link:hover{
     color: white;
-    font-size: 25px;
+    background: blue;
 }
 
 .nav-img{
     color: white;
+}
+
+.text{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.content_card{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 50px
+}
+
+.card img{
+    height: 200px;
 }
